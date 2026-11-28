@@ -1,3 +1,4 @@
+<div align="justify">
 # AKAP11 RNA Sequencing Workflow on Expanse
 
 **Part 1 of the project: from FASTQ files to gene counts.** Part 2, the Python analysis of the counts, is described in the [main README](../README.md) and summarized in section 14.
@@ -1132,3 +1133,4 @@ With only three samples per group, any method can find strong effects but will m
 | TPM | Transcripts per million: expression normalized for gene length and sequencing depth |
 | work/ folder | Where Nextflow keeps every task's files, and what makes -resume possible |
 
+</div>
