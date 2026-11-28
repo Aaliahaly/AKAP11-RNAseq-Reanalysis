@@ -14,7 +14,7 @@ All files are tab-separated, with a header row.
 |---|---|---|
 | paper_info.tsv | Whole&nbsp;paper | Citation, the gene measured in Fig. 1B and how, the sample that looks most different in the paper's heatmap (Fig. 2C), and the paper's headline GSEA finding (its keywords and direction) |
 | paper_summary.tsv | Fig.&nbsp;2B&nbsp;and&nbsp;others | Number of significant genes (total, down, up), the paper's two cutoffs, and two values read off figures: the longest bar in Fig. 2E (−log10 FDR) and the top of the Fig. 2F color scale (−log10 padj) |
-| paper_methods.tsv | Methods | Each step of the paper's pipeline next to ours. Text in `{curly brackets}` in the `this_project` column is filled in by the code from `settings.py` and the results, so this table can't go out of date. `affects_gene_list` says whether the step comes before the list of significant genes is made (`yes`) or after it (`no`, e.g. GSEA); only `yes` steps are given as reasons for differences in that list |
+| paper_methods.tsv | Methods | Each step of the paper's pipeline next to mine. Text in `{curly brackets}` in the `this_project` column is filled in by the code from `settings.py` and the results, so this table can't go out of date. `affects_gene_list` says whether the step comes before the list of significant genes is made (`yes`) or after it (`no`, e.g. GSEA); only `yes` steps are given as reasons for differences in that list |
 | paper_degs.tsv | Fig.&nbsp;2D | Top 30 down and top 30 up genes, log2 fold change and adjusted p-value |
 | paper_volcano_labels.tsv | Fig.&nbsp;2A | The genes the paper labels on its volcano plot |
 | paper_reactome_ora.tsv | Fig.&nbsp;2E | Top 10 Reactome pathways |
