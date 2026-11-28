@@ -1,8 +1,8 @@
 # Reference values from the paper
 
-Farhangdoost et al. (2025) Molecular Psychiatry 30:4543-4557, https://doi.org/10.1038/s41380-025-03040-x
+Farhangdoost, N., Liao, C., Liu, Y. et al. Transcriptomic and epigenomic consequences of heterozygous loss-of-function mutations in AKAP11, a shared risk gene for bipolar disorder and schizophrenia. Mol Psychiatry 30, 4543–4557 (2025). https://doi.org/10.1038/s41380-025-03040-x
 
-compare_to_paper.py and plot_paper_figures.py check our results against these files.
+compare_to_paper.py and plot_paper_figures.py check my results against these files.
 
 **Why these values are in files and not in the code:** they are facts copied from the paper, not choices made by the analysis. Keeping them here means the Python code contains no paper-specific numbers, sample names or gene names, so the same code can be pointed at another paper by replacing these files. The file names themselves are set in `settings.py` (PART 9).
 
@@ -23,4 +23,4 @@ All files are tab-separated, with a header row.
 
 Values read off a figure (rather than from a table in the paper) are approximate; the report says so where they are used.
 
-The code counts the rows of these files instead of assuming their size. For example, our Fig. 2D shows as many top genes per direction as paper_degs.tsv has (30), and Fig. 2F shows as many terms per direction as paper_gsea_go_mf.tsv has (10).
+The figure sizes come from the paper's tables, not from fixed numbers in the code. For example, Fig. 2D shows 30 genes per direction because the paper's table (paper_degs.tsv) lists 30, and Fig. 2F shows 10 terms per direction because paper_gsea_go_mf.tsv lists 10.
