@@ -1,0 +1,29 @@
+Gene set files: where they came from
+====================================
+
+Both .gmt files were downloaded once from Enrichr (Ma'ayan Lab) and saved
+in this folder, so the analysis can use them without internet.
+
+File                       Enrichr library             Gene sets  Used by
+-------------------------  --------------------------  ---------  -----------------------------
+reactome_human.gmt         Reactome_2022 (human)          1,817   ORA (run_ora.py), always
+go_biological_process.gmt  GO_Biological_Process_2025     5,342   GSEA (run_gsea.py), only when
+                                                                  gsea_gene_sets is set to this
+                                                                  file in settings.py (offline)
+
+Format: one gene set per line, tab-separated:
+    term name (with its Reactome or GO ID) <tab> (empty) <tab> gene 1 <tab> gene 2 ...
+
+To download them again:
+
+    curl -o reactome_human.gmt \
+        "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=Reactome_2022"
+    curl -o go_biological_process.gmt \
+        "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=GO_Biological_Process_2025"
+
+To check a download, count the gene sets (should match the table above):
+
+    wc -l reactome_human.gmt go_biological_process.gmt
+
+Source: Enrichr, https://maayanlab.cloud/Enrichr/#libraries
+Reactome: https://reactome.org    Gene Ontology: https://geneontology.org
