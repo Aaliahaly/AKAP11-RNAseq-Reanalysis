@@ -3,7 +3,7 @@
 run_paper_gsea.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does?
     It runs a SECOND GSEA, set up like the paper's Fig. 2F, so that
     figure can be redrawn and compared term by term:
 
@@ -18,22 +18,22 @@ WHAT THIS FILE DOES
     GO collection and the size limits. Any difference between the two
     GSEA runs therefore comes from the gene sets, not the genes.
 
-WHERE IT FITS
+Where it fits? 
     Step 10. It runs only if the paper_reference folder exists, just
     before compare_to_paper.py and plot_paper_figures.py, which both
     use its results.
 
-INPUT
+Input: 
     output   the results folder (it reads 09_gsea_gene_ranking.rnk)
 
-OUTPUT FILE
+Output: 
     12_fig2F_gsea_go_mf.tsv   results for every GO term tested
 
     It needs internet, to download the GO collection. Without it, this
     step is skipped with a message and the rest of the analysis still
     runs; only the Fig. 2F plot is missing.
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this file:
     None    a special value meaning "nothing". This function returns
             None when the GSEA couldn't run, so the next steps can tell.
 ===================================================================
