@@ -3,7 +3,7 @@
 plot_target_gene.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does?
     It makes a bar plot for ONE gene you choose (for this project,
     AKAP11, the gene that was knocked out), with one bar per sample
     (08_target_gene.png). It also saves that gene's test results
@@ -12,11 +12,11 @@ WHAT THIS FILE DOES
     For AKAP11 this checks the knockout itself: is AKAP11 lower in
     every knockout clone?
 
-WHERE IT FITS
+Where it fits? 
     Step 6. It only runs if you typed a gene name as the last word of
     the command, e.g.  ... results_folder AKAP11
 
-INPUTS
+Inputs: 
     results       the test results from fit_model.py
     normalized    the normalized counts from fit_model.py
     metadata      each sample's group
@@ -24,11 +24,11 @@ INPUTS
     colors        a color per group (WT blue, KO red)
     output        the results folder
 
-OUTPUT FILES
+Outputs:
     08_target_gene.png            the bar plot
     08_target_gene_results.tsv    the gene's row(s) from the results
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this file: 
     .str.upper()   make every text value in a column UPPERCASE
     .idxmax()      the row label of the largest value in a column
     .map(dict)     replace each value using a dictionary,
