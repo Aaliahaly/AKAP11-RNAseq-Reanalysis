@@ -3,7 +3,7 @@
 plot_ma.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What does this file do?
     It makes the MA plot (06_ma.png). Every dot is one gene:
 
         x-axis (left/right) = how highly the gene is expressed on
@@ -16,7 +16,7 @@ WHAT THIS FILE DOES
     The name comes from the two axes in the original version of this
     plot: M (the log ratio, our fold change) against A (the average).
 
-WHY MAKE IT, IF WE HAVE A VOLCANO PLOT?
+Why to make this plot, if we have a volcano plot? 
     It shows something the volcano plot hides: whether changes depend
     on how highly a gene is expressed. Genes with very low counts can
     show huge fold changes just by chance (2 reads vs 0 reads is an
@@ -24,20 +24,20 @@ WHY MAKE IT, IF WE HAVE A VOLCANO PLOT?
     fans out. A healthy analysis has significant genes spread across
     the whole range, not only at the low end.
 
-WHERE IT FITS
+Where it fits? 
     Called at the end of plot_volcano.py, which passes it the gene
     table it has already prepared.
 
-INPUTS
+Inputs:
     plot_data          the gene table from plot_volcano.py
     direction_colors   the color for each direction label
     direction_labels   the legend text for each direction label
     output             the results folder
 
-OUTPUT FILE
+Output:
     06_ma.png
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this script:
     for name, group in table.groupby("column"):
         split a table into smaller tables, one per value of a column,
         and loop over them. "name" is the value, "group" is the
