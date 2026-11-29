@@ -3,7 +3,7 @@
 run_ora.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does?
     It runs ORA (over-representation analysis) with Reactome pathways,
     repeating the analysis in the paper's Fig. 2E.
 
@@ -19,18 +19,18 @@ WHAT THIS FILE DOES
     The chance of that is calculated with the hypergeometric test,
     which is exactly the "marbles from a bag" calculation.
 
-WHERE IT FITS
+Where it fits? 
     Step 8, after GSEA.
 
-INPUTS
+Inputs:
     results    the test results from fit_model.py
     output     the results folder
     (and the pathway file named in settings.py: reactome_human.gmt)
 
-OUTPUT FILE
+Outputs:
     10_reactome_ora.tsv   one row per pathway tested
 
-THE NUMBERS FOR EACH PATHWAY, WITH THE MARBLE NAMES
+The numbers for each pathway, with the marble names:
     N  = genes in the background             (marbles in the bag)
     n  = significant genes                   (marbles pulled out)
     K  = the pathway's genes in the background  (red marbles in the bag)
@@ -40,7 +40,7 @@ THE NUMBERS FOR EACH PATHWAY, WITH THE MARBLE NAMES
     By chance we'd expect about n x K / N red marbles. The
     hypergeometric test gives the probability of getting k or more.
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this file:
     set         like a list, but each item appears only once, and
                 checking "is x in it?" is very fast
     continue    skip the rest of this loop round and go to the next
