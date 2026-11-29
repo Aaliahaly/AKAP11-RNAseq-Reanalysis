@@ -3,7 +3,7 @@
 run_gsea.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does? 
     It runs GSEA (gene set enrichment analysis) with GSEApy.
 
     The idea in three steps:
@@ -19,25 +19,25 @@ WHAT THIS FILE DOES
     significant ones. So it can find a pathway whose genes each change
     only a little, but all in the same direction.
 
-WHERE IT FITS
+Where it fits? 
     Step 7, after the plots of single genes.
 
-INPUTS
+Input:
     results     the test results from fit_model.py
     gene_sets   which GO collection to test (from settings.py)
     output      the results folder
 
-OUTPUT FILES
+Output files:
     09_gsea_gene_ranking.rnk   the ordered gene list
     09_gsea_pathways.tsv       results for every GO term tested
 
-RETURNS (to run_analysis.py)
+Returns (to run_analysis.py)
     pathways     the results table (also saved as 09_gsea_pathways.tsv)
     enrichment   GSEApy's full result, which also holds each term's
                  running enrichment score curve; plot_gsea_enrichment.py
                  draws the classic GSEA plots from it
 
-HOW TO READ THE RESULTS
+How to read the results:
     NES (normalized enrichment score)
         positive -> the term's genes lean toward the top (up in KO)
         negative -> they lean toward the bottom (down in KO)
@@ -46,7 +46,7 @@ HOW TO READ THE RESULTS
         how significant the term is, corrected for testing thousands
         of terms. Below 0.05 counts as significant.
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this file: 
     try: ... except Exception as error: ...
         "try" runs the code under it. If anything inside goes wrong,
         Python jumps to "except" instead of crashing, and "error"
