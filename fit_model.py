@@ -3,10 +3,9 @@
 fit_model.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does?
     The main statistics: differential expression. For every gene it
     asks:
-
         "Is this gene expressed at a different level in KO than in WT,
          more than we'd expect from normal sample-to-sample variation?"
 
@@ -14,11 +13,11 @@ WHAT THIS FILE DOES
     widely used tools for this question. It also makes two expression
     tables (normalized counts and VST) that later plots use.
 
-WHERE IT FITS
+Where it fits?
     Step 2. run_analysis.py calls fit_model() right after
     read_counts(), and passes it the three tables read_counts() made.
 
-INPUTS
+Inputs:
     counts            filtered counts from read_counts.py (genes x samples)
     metadata          each sample's group (WT or KO)
     annotation        each gene's name and plot label
@@ -26,7 +25,7 @@ INPUTS
     comparison_group  "KO"
     output            the results folder
 
-OUTPUT FILES
+Outputs:
     01_sample_qc.tsv                 one row per sample: group, QC
                                      numbers, DESeq2 size factor
     02_differential_expression.tsv   one row per gene: fold change,
@@ -35,7 +34,7 @@ OUTPUT FILES
     02_normalized_counts.tsv         normalized counts (genes x samples)
     02_vst_expression.tsv            VST expression (genes x samples)
 
-HOW DESeq2 WORKS, IN SHORT
+How DESeq2 works, in short:
     1. Size factors: some samples were sequenced more deeply, so every
        gene has more reads in them. DESeq2 works out one scaling number
        per sample (its "size factor") to make samples comparable.
@@ -49,7 +48,7 @@ HOW DESeq2 WORKS, IN SHORT
     4. Correction: the p-values are adjusted for testing ~26,000 genes
        at once (Benjamini-Hochberg), giving "padj".
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this script:
     .T          "transpose": swap a table's rows and columns
     object.method()
                 PyDESeq2 creates an object (the model) that we then
