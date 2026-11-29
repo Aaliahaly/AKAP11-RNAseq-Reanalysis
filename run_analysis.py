@@ -3,7 +3,7 @@
 run_analysis.py      <-- START HERE
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does?
     This is the main file. It runs the whole analysis from start to
     finish. It doesn't do the calculations itself: it reads what you
     typed in Terminal, then calls the other files one after another.
@@ -32,7 +32,7 @@ WHAT THIS FILE DOES
     Steps 11 to 13 run only if the paper_reference folder exists, so
     the same code still works on a different dataset.
 
-HOW TO RUN IT (type it all on one line in Terminal)
+How to run it? (type it all on one line in Terminal)
 
     python3 run_analysis.py counts.tsv samples.tsv WT KO results_folder AKAP11
 
@@ -43,12 +43,12 @@ HOW TO RUN IT (type it all on one line in Terminal)
         results_folder  where every output file is saved
         AKAP11          OPTIONAL: one gene to draw a bar plot for
 
-OUTPUT
+Output
     Every file in the results folder, numbered by step (01_ to 12_).
     The settings for every step (cutoffs, gene set collections, and
     so on) are in settings.py.
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this file:
     sys.argv        the list of words typed in Terminal
     sys.exit(text)  print the text and stop the program
     from x import y use the function y written in the file x.py
