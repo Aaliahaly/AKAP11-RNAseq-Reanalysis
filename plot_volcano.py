@@ -3,7 +3,7 @@
 plot_volcano.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does? 
     It makes the volcano plot (05_volcano.png). Every dot is one gene:
 
         x-axis (left/right) = how much the gene changed
@@ -18,21 +18,21 @@ WHAT THIS FILE DOES
     At the end it also calls plot_ma() (in plot_ma.py) to make the
     MA plot, because both plots use the same prepared gene table.
 
-WHERE IT FITS
+Where it fits: 
     Step 4, after the PCA.
 
-INPUTS
+Inputs:
     results            the test results from fit_model.py
     reference_group    "WT"
     comparison_group   "KO"
     colors             a color per group (WT blue, KO red)
     output             the results folder
 
-OUTPUT FILES
+Outputs:
     05_volcano.png          the plot
     05_volcano_labels.tsv   the numbers for every gene named on the plot
 
-WHY -log10 OF THE P-VALUE?
+Why -log10 of the p-value?
     Small p-values mean strong evidence, but on a normal axis 0.001
     and 0.000001 would both sit squashed near zero. -log10 turns them
     into numbers that grow as the evidence gets stronger:
@@ -40,7 +40,7 @@ WHY -log10 OF THE P-VALUE?
         padj = 0.001    -> -log10 = 3
         padj = 1e-20    -> -log10 = 20
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this script? 
     dictionary { key: value }
                 a lookup table, used here to match each direction
                 label to a color and a legend text
