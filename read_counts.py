@@ -24,13 +24,13 @@ Where it fits?
     Step 1 of the analysis. run_analysis.py calls read_counts() first,
     and every later step uses the three tables it returns.
 
-Input:
+Inputs:
     count_file        path to the count table
     sample_file       path to the sample sheet
     reference_group   the baseline group, here "WT"
     comparison_group  the group compared with it, here "KO"
 
-Output: (returned to run_analysis.py, not saved as files)
+Outputs: (returned to run_analysis.py, not saved as files)
     filtered    counts for the genes we keep (genes x samples)
     metadata    one row per sample: its group and two QC numbers
     annotation  one row per gene: its name and its plot label
