@@ -3,7 +3,7 @@
 plot_gsea_enrichment.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does?
     It draws classic GSEA enrichment plots (09_gsea_enrichment_plots.png)
     for the top GO terms in each direction: the figure style of the
     original GSEA software, used in most papers that report GSEA.
@@ -27,11 +27,11 @@ WHAT THIS FILE DOES
     the top terms HIGHER in KO. Each title gives the term's NES and
     FDR q-value.
 
-WHERE IT FITS
+Where it fits?
     Step 7, right after run_gsea.py (and next to plot_pathways.py,
     which draws the summary bar chart of the same GSEA).
 
-INPUTS
+Inputs?
     pathways           the GSEA table from run_gsea.py
                        (already sorted, most significant first)
     enrichment         GSEApy's full result, from run_gsea.py. It holds
@@ -40,10 +40,10 @@ INPUTS
     comparison_group   "KO"
     output             the results folder
 
-OUTPUT FILE
+Outputs?
     09_gsea_enrichment_plots.png
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this file:
     plt.subplots(rows, columns, gridspec_kw={"height_ratios": [...]})
                     make a grid of drawing areas, some taller than
                     others
