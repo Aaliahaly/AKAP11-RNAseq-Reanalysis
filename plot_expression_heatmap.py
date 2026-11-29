@@ -3,7 +3,7 @@
 plot_expression_heatmap.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does?
     It makes a clustered heatmap of the top significant genes
     (07_de_heatmap.png): by default the top 25 genes lower in KO and
     the top 25 genes higher in KO (heatmap_genes and heatmap_balanced
@@ -27,10 +27,10 @@ WHAT THIS FILE DOES
       - Do the top genes change consistently in all three knockout
         clones, or is one clone driving the result?
 
-WHERE IT FITS
+Where it fits:
     Step 5, after the volcano and MA plots.
 
-INPUTS
+Inputs:
     results            the test results from fit_model.py
                        (already sorted, smallest padj first)
     transformed        the VST expression table from fit_model.py
@@ -39,14 +39,14 @@ INPUTS
     number_of_genes    how many genes to show (50, from settings.py)
     output             the results folder
 
-OUTPUT FILES
+Outputs:
     07_de_heatmap.png        genes as rows: tall, for reports and GitHub
     07_de_heatmap_wide.png   the same heatmap turned sideways (genes as
                              columns, samples as rows): wide, so it fits
                              a 16:9 presentation slide with readable
                              gene names
 
-WHY Z-SCORES?
+Why z-scores?
     Genes have very different expression levels: one gene might sit
     around 15 on the VST scale and another around 5. Colored by raw
     value, the heatmap would only show which genes are high overall.
@@ -55,7 +55,7 @@ WHY Z-SCORES?
     usual. Clustering also needs z-scores, so that genes are grouped by
     their PATTERN across samples, not by how highly they're expressed.
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this file?
     max(a, b)   the larger of two numbers
     .loc[list_of_labels]
                 pick rows by their labels, e.g. a list of gene IDs
