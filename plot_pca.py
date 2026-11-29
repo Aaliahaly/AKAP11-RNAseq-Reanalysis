@@ -3,7 +3,7 @@
 plot_pca.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does? 
     It makes two plots that compare the SAMPLES with each other
     (not the genes):
 
@@ -23,22 +23,22 @@ WHAT THIS FILE DOES
     Both plots answer: "Do the samples group by genotype (WT vs KO),
     and is any sample an outlier?"
 
-WHERE IT FITS
+Where it fits? 
     Step 3, after the model (fit_model.py).
 
-INPUTS
+Inputs:
     count_file    the original count table (ALL genes, unfiltered)
     transformed   the VST table from fit_model.py (filtered genes)
     metadata      each sample's group
     colors        a color for each group (WT blue, KO red)
     output        the results folder
 
-OUTPUT FILES
+Outputs:
     03_pca.png, 03_pca_scores.tsv    the PCA plot and each sample's
                                      PC1/PC2 position
     04_sample_correlation.png        the correlation heatmap
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this script:
     fig, ax = plt.subplots(...)
                   make an empty figure (fig) with one drawing area (ax)
     for name, row in table.iterrows():
