@@ -3,7 +3,7 @@
 plot_paper_figures.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does?
     It redraws the paper's figures from OUR results, panel by panel,
     so they can be put side by side with the published ones.
     (Which paper, and every value taken from it, is read from the
@@ -28,7 +28,7 @@ WHAT THIS FILE DOES
     It also writes a report, 12_paper_figures_report.md, that says for
     every panel what matches, what differs, and why.
 
-WHERE IT FITS
+Where it fits?
     Step 13, the last step. run_analysis.py calls it if the
     paper_reference folder exists. You can also run it on its own:
 
@@ -36,13 +36,13 @@ WHERE IT FITS
 
     (the results folder, the reference group, the comparison group).
 
-INPUTS (all read from files, so it can run on its own)
+Inputs (all read from files, so it can run on its own)
     from the results folder: the 01_, 02_, 10_, 11_ and 12_fig2F_
         files (their names are in settings.py, PART 10)
     from the paper_reference folder: values copied from the paper
         (see paper_reference/README.md)
 
-OUTPUT FILES (names set in settings.py, PART 10)
+Outputs (names set in settings.py, PART 10)
     12_fig1B_target_gene_relative.png / .tsv
     12_fig2A_volcano.png
     12_fig2B_deg_counts.png
@@ -51,14 +51,14 @@ OUTPUT FILES (names set in settings.py, PART 10)
     12_fig2F_gsea_go_mf.png
     12_paper_figures_report.md
 
-WHY NO RESULT IS TYPED INTO THE REPORT TEXT
+Why no result is typed into the report text? 
     Every number, gene name and sample name in the report is filled
     in from our results or from the paper_reference files when the
     code runs. Sentences that make a claim ("matches", "differs") are
     only written when the data actually show it. So if the data, a
     setting, or even the paper changes, the report stays correct.
 
-HOW THE FILE IS ORGANIZED
+How this file is organized?
     PART 1   small helper functions
     PART 2   one function per figure panel. Each one draws its figure
              (if it can) and returns two things:
@@ -68,7 +68,7 @@ HOW THE FILE IS ORGANIZED
              writes the report
     PART 4   the code that runs when you start this file on its own
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this file:
     return notes, status
              a function can send back two values at once; the caller
              receives them with  notes, status = some_function(...)
