@@ -3,11 +3,11 @@
 save_plot.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does? 
     It contains ONE small function, save_plot(), that saves a figure
     to a .png file and then closes it.
 
-WHERE IT FITS
+What it fits?
     Every plotting script ends with a line like:
 
         save_plot(fig, output / "03_pca.png")
@@ -16,7 +16,7 @@ WHERE IT FITS
     project is saved the same way (same sharpness, same margins).
     To change how ALL plots are saved, you only change this file.
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this script?
     import ... as ...   load a library and give it a short nickname
     def                 start a new function (a named, reusable
                         block of code)
