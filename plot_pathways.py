@@ -3,7 +3,7 @@
 plot_pathways.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does?
     It makes the GSEA bar plot (09_gsea_pathways.png). Each bar is
     one GO term:
 
@@ -15,10 +15,10 @@ WHAT THIS FILE DOES
     The longer the bar, the stronger the shift. Each label also shows
     the term's FDR q-value (its corrected significance).
 
-WHERE IT FITS
+Where it fits?
     Step 7, right after run_gsea.py.
 
-INPUTS
+Inputs:
     pathways           the GSEA table from run_gsea.py
                        (already sorted, most significant first)
     reference_group    "WT"
@@ -26,10 +26,10 @@ INPUTS
     colors             a color per group
     output             the results folder
 
-OUTPUT FILE
+Output:
     09_gsea_pathways.png
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this script:
     text.replace("_", " ")   swap every "_" in a piece of text for " "
     f"{value:.3g}"           write a number with up to 3 significant
                              digits, e.g. 0.0123
