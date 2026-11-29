@@ -40,10 +40,8 @@ def save_plot(fig, path):
     """Save a figure to a file, then close it."""
 
     # This function receives two things (its "arguments"):
-    #
     #   fig  -> the figure to save. Each plotting script makes one with
     #           a line like:  fig, ax = plt.subplots(...)
-    #
     #   path -> where to save it: a folder plus a file name, for example
     #           akap11_go_bp_results/03_pca.png
     #           The file ending (.png) tells matplotlib which image
@@ -54,14 +52,12 @@ def save_plot(fig, path):
     # image that still has a modest file size).
 
     # Write the figure to the file.
-    #
     # bbox_inches="tight" trims the extra white border around the
     # figure. It also makes sure labels or legends that stick out past
     # the plot's edge are kept, instead of being cut off.
     fig.savefig(path, dpi=image_resolution, bbox_inches="tight")
 
     # Close the figure now that it is saved.
-    #
     # Every open figure uses computer memory. Our analysis makes more
     # than 15 figures, so without closing them they would all stay in
     # memory until the program finished (matplotlib also prints a
