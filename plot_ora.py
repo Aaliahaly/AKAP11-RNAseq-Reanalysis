@@ -3,7 +3,7 @@
 plot_ora.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does?
     It makes the Reactome ORA bar plot (10_reactome_ora.png), drawn
     like the paper's Fig. 2E.
 
@@ -11,11 +11,11 @@ WHAT THIS FILE DOES
     FDR, which means stronger evidence that the pathway has more of
     our significant genes than we'd expect by chance.
 
-WHERE IT FITS
+Where it fits? 
     Step 10. run_analysis.py calls it right after run_ora.py, but only
     if run_ora.py tested at least one pathway.
 
-INPUTS
+Inputs:
     ora     the table made by run_ora.py, one row per pathway, already
             sorted with the smallest FDR first. Columns used here:
                 Term                       the pathway's name
@@ -24,10 +24,10 @@ INPUTS
                 fdr                        the adjusted p-value
     output  the results folder
 
-OUTPUT FILE
+Output:
     10_reactome_ora.png
 
-PYTHON IDEAS USED IN THIS FILE
+Python ideas used in this script: 
     table.head(10)     the first 10 rows of a table
     text.split(x)[0]   cut a text at x and keep the piece BEFORE it
     text.strip()       remove spaces from the start and end of a text
