@@ -1,5 +1,3 @@
-<div align="justify">
-
 # AKAP11 RNA-seq Reanalysis
 
 **BINF 5240 Bioinformatics Computing: Course's Final Project**
@@ -568,4 +566,3 @@ Data and tools:
 
 This repository was made for the BINF 5240 course project. The RNA-seq data belongs to the original authors.
 
-</div>
