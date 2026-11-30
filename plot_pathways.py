@@ -97,7 +97,6 @@ def plot_pathways(pathways, reference_group, comparison_group, colors, output):
         q_value = row["FDR q-val"]
 
         # Add the q-value after the term name.
-        #
         # With 1,000 permutations, GSEApy can't measure a q-value
         # smaller than about 0.001. When it's smaller than that, GSEApy
         # writes exactly 0. A q-value of 0 isn't really possible, so we
