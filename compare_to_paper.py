@@ -3,7 +3,7 @@
 compare_to_paper.py
 ===================================================================
 
-WHAT THIS FILE DOES
+What this file does?
     It checks our results against the published paper, automatically.
     (Which paper, and all its numbers, are read from the files in the
     paper_reference folder; for this project that is
@@ -19,25 +19,25 @@ WHAT THIS FILE DOES
       4. Did our GSEA find the paper's GO terms, going the
          same way?                                             (Fig. 2F)
 
-WHERE IT FITS
+Where it fits?
     Step 12. run_analysis.py calls it near the end, if the
     paper_reference folder exists. You can also run it on its own, on
     a results folder you already have:
 
         python3 compare_to_paper.py akap11_go_bp_results
 
-INPUTS
+Inputs:
     output            the results folder (it reads the 01_, 02_, 09_,
                       10_ and, if present, 12_fig2F_ files from it)
     reference_folder  the paper_reference folder
 
-OUTPUT FILES (names set in settings.py, PART 10)
+Output files (names set in settings.py, PART 10)
     11_comparison_with_paper.md      a short report you can read
     11_paper_gene_comparison.tsv     question 2, gene by gene
     11_paper_term_comparison.tsv     questions 3 and 4, term by term
     11_paper_vs_our_fold_change.png  question 2 as a scatter plot
 
-HOW THE "VERDICTS" ARE DECIDED (rules of thumb)
+How the "Verdicts" are decided (rules of thumb)
     The cutoffs are in settings.py (PART 7), each with its reason:
     question 1: totals within similar_total_percent (20%)  -> "similar"
     question 2: at least agree_direction_percent (80%) of
@@ -50,13 +50,13 @@ HOW THE "VERDICTS" ARE DECIDED (rules of thumb)
                 (and, if tested, at least 80% of the paper's GO
                 terms going the same way                   -> "agree")
 
-WHY NO NUMBER FROM THE PAPER IS TYPED IN THIS FILE
+Why no number from the paper is typed in this file?
     Every number from the paper comes from a file in paper_reference,
     and every sentence in the report that mentions a number fills it
     in from the data. If the data or a setting changes, the report
     changes with it; it can never show an old number.
 
-PYTHON IDEAS USED IN THIS FILE
+Python concepts used in this script?
     Path(...)        a file or folder path; "/" joins a folder and a
                      file name, e.g.  output / "02_results.tsv"
     np.nan           NumPy's "missing value" marker
