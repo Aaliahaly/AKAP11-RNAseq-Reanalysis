@@ -46,7 +46,7 @@ This project reanalyzes bulk RNA-seq data from human iPSC-derived neurons: three
 
 ## Background
 
-AKAP11 (A-kinase anchoring protein 11) anchors protein kinase A (PKA) and GSK3β. Rare loss-of-function variants in *AKAP11* are among the strongest known genetic risk factors for **bipolar disorder and schizophrenia**. Farhangdoost et al. used CRISPR to make heterozygous *AKAP11* knockout iPSC lines, turned them into neurons, and measured gene expression (RNA-seq) and DNA methylation.
+*AKAP11* (A-kinase anchoring protein 11) anchors protein kinase A (PKA) and GSK3β. Rare loss-of-function variants in *AKAP11* are among the strongest known genetic risk factors for **bipolar disorder and schizophrenia**. Farhangdoost et al. used CRISPR to make heterozygous *AKAP11* knockout iPSC lines, turned them into neurons, and measured gene expression (RNA-seq) and DNA methylation.
 
 This project asks: **starting from the same raw reads but with a different, modern pipeline, do we reach the same conclusions?**
 
