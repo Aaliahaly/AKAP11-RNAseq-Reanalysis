@@ -266,7 +266,6 @@ def read_gene_comparison(output):
 
 def read_sample_labels(reference_folder, samples):
     """Short labels for the samples, e.g. "AKAP11_KO_clone20" -> "KO clone 20".
-
     The labels come from paper_fig2c_columns.tsv. Any sample not in
     that file keeps its own name as its label, so nothing breaks with
     another dataset.
@@ -295,7 +294,6 @@ def read_sample_labels(reference_folder, samples):
 # ===================================================================
 # Fig. 1B: the knocked-out gene in each clone, relative to WT
 # ===================================================================
-#
 # The paper measured the knocked-out gene (AKAP11, named in
 # paper_info.tsv) by RT-qPCR and showed each clone relative to WT
 # (WT = 1). We do the same with RNA-seq: each clone's normalized count
@@ -306,7 +304,6 @@ def plot_fig1b(results, normalized, metadata, info, reference_group, reference_f
     # ---------------------------------------------------------------
     # STEP 1: Our numbers
     # ---------------------------------------------------------------
-
     # The gene and the method the paper used, from paper_info.tsv.
     gene = info["fig1b_gene"]
     method = info["fig1b_method"]
